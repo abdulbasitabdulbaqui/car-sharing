@@ -25,10 +25,10 @@ jobs:
           distribution: temurin
           java-version: "17"
           cache: maven
-          cache-dependency-path: backend/pom.xml
+          cache-dependency-path: Backend/pom.xml
 
       - name: Build and test with Maven
-        working-directory: backend
+        working-directory: Backend
         run: mvn -B clean verify
 
       - name: Upload backend JAR
