@@ -28,7 +28,7 @@ jobs:
           cache-dependency-path: pom.xml
 
       - name: Build and test with Maven
-        working-directory: backend
+        working-directory: Build and test with Maven
         run: mvn -B clean verify
 
       - name: Upload backend JAR
