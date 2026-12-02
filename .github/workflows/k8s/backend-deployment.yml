@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: backend
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: backend
+  template:
+    metadata:
+      labels:
+        app: backend
+    spec:
+      containers:
+        - name: backend
+          image: 339713094763.dkr.ecr.us-east-1.amazonaws.com/car-sharing:backend-4be5dc7f31c875ba7cf8f17e8457f1116342bd10
+          ports:
+            - containerPort: 8080

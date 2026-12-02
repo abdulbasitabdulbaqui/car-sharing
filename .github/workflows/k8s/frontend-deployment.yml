@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: frontend
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: frontend
+  template:
+    metadata:
+      labels:
+        app: frontend
+    spec:
+      containers:
+        - name: frontend
+          image: 339713094763.dkr.ecr.us-east-1.amazonaws.com/car-sharing:frontend-4be5dc7f31c875ba7cf8f17e8457f1116342bd10
+          ports:
+            - containerPort: 80
