@@ -17,3 +17,6 @@ spec:
           image: 339713094763.dkr.ecr.us-east-1.amazonaws.com/car-sharing:backend-4be5dc7f31c875ba7cf8f17e8457f1116342bd10
           ports:
             - containerPort: 8080
+          envFrom:
+            - configMapRef:
+                name: backend-config
