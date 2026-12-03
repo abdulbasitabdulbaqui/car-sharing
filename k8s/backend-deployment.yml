@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: backend
-          image: 153828470677.dkr.ecr.us-east-1.amazonaws.com/car-sharing:backend-c69fa5b43f4b389d63101223e1c49f781bc239ac
+          image: 153828470677.dkr.ecr.us-east-1.amazonaws.com/car-sharing:backend-4a86fddb7269702d08fca807b137fca6888dd62f
           ports:
             - containerPort: 8080
           envFrom:
