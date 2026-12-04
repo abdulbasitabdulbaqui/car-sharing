@@ -14,6 +14,6 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: 153828470677.dkr.ecr.us-east-1.amazonaws.com/car-sharing:frontend-4e91d9eafe087ef9e59ca92a61a233a84731c3f9
+          image: 101553891888.dkr.ecr.us-east-1.amazonaws.com/car-sharing:frontend-ff0b151b483f8af05931262619a9fbad1e6e662b
           ports:
             - containerPort: 80
